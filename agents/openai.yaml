@@ -1,4 +1,4 @@
 interface:
-  display_name: "儿童活动排期及海报制作"
-  short_description: "核对每周课表与双语流程，确认总览和单课样张，制作PNG海报并归档清理"
-  default_prompt: "请使用 $weekly-course-posters，根据本周最新课表和教案，完成信息核对、两类样张确认及PNG海报交付。"
+  display_name: "每周课程海报、文案与银豹"
+  short_description: "核对课表，整图制作双语海报，精简分龄招募文案，按授权更新银豹课程封面和课卡详情"
+  default_prompt: "请用 $weekly-course-posters 核对本周课表和教案，制作海报及朋友圈短文案，列出银豹封面和课卡详情的对应关系，先不发布。"
